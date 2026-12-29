@@ -1,0 +1,14 @@
+[project]
+name = "02-airflow-workflow-orchestration-deploy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "apache-airflow==3.4.1",
+    "loguru>=0.8.0",
+    "python-dotenv>=1.2.5",
+    "requests>=2.34.2",
+    "sqlalchemy>=2.1.10",
+    "streamlit>=1.69.0",
+]
